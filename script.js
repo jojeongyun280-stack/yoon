@@ -8,11 +8,12 @@ const items = {
   knit: { title: "Volume / 니트와 비즈", src: "assets/knit.jpg" },
   thread: { title: "Line / 붉은 실", src: "assets/thread.jpg" },
   look: { title: "Look 01 / INNER WAVE", src: "assets/look.jpg" },
-  sleeve: { title: "Ruffle / 어깨 주름", src: "assets/sleeve.jpg" },
+  "look-front": { title: "Look 01 / 정면", src: "assets/lookbook-front.jpg" },
+  "look-side": { title: "Look 01 / 측면", src: "assets/lookbook-side.jpg" },
+  "look-back": { title: "Look 01 / 뒷모습", src: "assets/lookbook-back.jpg" },
   pleats: { title: "Pleats / 플리츠", src: "assets/pleats.jpg" },
-  collar: { title: "Collar / 붉은 칼라", src: "assets/collar.jpg" },
   waist: { title: "Eyelets / 허리선과 붉은 실", src: "assets/waist.jpg" },
-  portrait: { title: "Look 01 / 포트레이트", src: "assets/portrait.jpg" },
+  portrait: { title: "Look 01 / 포트레이트", src: "assets/look.jpg" },
   mood: { title: "INNER WAVE / 무드보드", src: "assets/moodboard.jpg" },
 };
 
